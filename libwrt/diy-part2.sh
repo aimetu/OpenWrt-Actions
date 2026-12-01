@@ -105,7 +105,6 @@ git clone --depth=1 -b main https://github.com/Openwrt-Passwall/openwrt-passwall
 
 # OpenClash ( Mihomo Kernel )
 rm -rf feeds/luci/applications/luci-app-openclash
-# git clone -b master https://github.com/vernesong/OpenClash.git package/luci-app-openclash
 git clone --depth=1 -b dev https://github.com/vernesong/OpenClash.git package/luci-app-openclash
 
 # nikki ( Mihomo Kernel )
@@ -122,14 +121,8 @@ git clone --depth=1 -b main https://github.com/nikkinikki-org/OpenWrt-nikki.git 
 
 # homeproxy ( SingBox Kernel )
 # rm -rf feeds/luci/applications/luci-app-homeproxy
-# git clone --depth=1 https://github.com/coffeelb/homeproxy.git package/luci-app-homeproxy
-# git clone --depth=1 https://github.com/coffeelb/luci-app-csing-box.git package/luci-app-csing-box
 # git clone --depth=1 https://github.com/XiaoHaiSly/luci-app-homeproxy.git package/luci-app-homeproxy
 # git clone --depth=1 -b dev https://github.com/immortalwrt/homeproxy.git package/luci-app-homeproxy
-# git clone --depth=1 https://github.com/szwjp/luci-app-homeproxy-pro.git package/luci-app-homeproxy
-
-# homeproxy-hiddify ( SingBox Kernel )
-# git clone --depth=1 https://github.com/1andrevich/homeproxy-hiddify.git package/luci-app-re-homeproxy
 
 # singbox-ui ( SingBox Kernel )
 # git clone --depth=1 -b main https://github.com/ang3el7z/luci-app-singbox-ui.git package/luci-app-singbox-ui
@@ -155,33 +148,26 @@ rm -rf package/luci-app-ssr-plus/{mosdns,mihomo,xray-core,hysteria,chinadns-ng,v
 # rm -rf feeds/packages/net/{xray-core,v2ray-core,v2ray-geodata,sing-box}
 # git clone --depth=1 https://github.com/sbwml/openwrt_helloworld.git package/openwrt_helloworld
 
-# daed ( eBPF 透明代理引擎, 需修改内核大小为 12M ）
+# daed & honk ( eBPF 透明代理引擎, 需修改内核大小为 12M ）
 # rm -rf feeds/packages/net/{dae,daed}
 # rm -rf feeds/luci/applications/{luci-app-dae,luci-app-daed}
 # git clone --depth=1 https://github.com/kenzok8/openwrt-daede.git package/luci-app-daede
-# git clone --depth=1 https://github.com/QiuSimons/luci-app-daed.git package/luci-app-daed
-
-# honk ( eBPF 透明代理引擎, 需修改内核大小为 12M ）
 git clone --depth=1 https://github.com/kenzok8/openwrt-honk.git package/luci-app-honk
-# git clone --depth=1 https://github.com/QiuSimons/luci-app-honk.git package/luci-app-honk
+# git clone --depth=1 https://github.com/QiuSimons/luci-app-daeuniverse.git package/luci-app-daeuniverse
 # git clone --depth=1 https://github.com/daeuniverse/openwrt-packages.git package/openwrt-honk
 
 # jdCloud ax6600 led screen ctrl
 rm -rf package/emortal/luci-app-athena-led
 # git clone --depth=1 -b main https://github.com/NONGFAH/luci-app-athena-led.git package/luci-app-athena-led
-git clone --depth=1 -b LuCI2-JS https://github.com/Sh1rokoDev/luci-app-athena-led.git package/luci-app-athena-led
-# git clone --depth=1 https://github.com/perlyz/JDC-AX6600-Athena-LED-Controller-C.git package/luci-app-athena-led
-# git clone --depth=1 -b main https://github.com/unraveloop/JDC-AX6600-Athena-LED-Controller.git package/luci-app-athena-led
-# sed -i "s/version = "2.5.0"/version = "2.4.0"/g" package/luci-app-athena-led/athena-led/Cargo.toml
-# sed -i "s/PKG_VERSION:=2.5.0/PKG_VERSION:=2.4.0/g" package/luci-app-athena-led/athena-led/Makefile
-# sed -i "s/PKG_VERSION:=2.5.0/PKG_VERSION:=2.4.0/g" package/luci-app-athena-led/luci-app-athena-led/Makefile
+# git clone --depth=1 -b LuCI2-JS https://github.com/Sh1rokoDev/luci-app-athena-led.git package/luci-app-athena-led
+git clone --depth=1 -b main https://github.com/unraveloop/JDC-AX6600-Athena-LED-Controller.git package/luci-app-athena-led
+sed -i "s/version = "2.5.0"/version = "2.4.0"/g" package/luci-app-athena-led/athena-led/Cargo.toml
+sed -i "s/PKG_VERSION:=2.5.0/PKG_VERSION:=2.4.0/g" package/luci-app-athena-led/athena-led/Makefile
+sed -i "s/PKG_VERSION:=2.5.0/PKG_VERSION:=2.4.0/g" package/luci-app-athena-led/luci-app-athena-led/Makefile
 
 # luci-app-diskman
 # rm -rf feeds/luci/applications/luci-app-diskman
 # git clone --depth=1 https://github.com/lisaac/luci-app-diskman.git package/luci-app-diskman
-
-# filemanager
-# git clone --depth=1 -b main https://github.com/sbwml/luci-app-filemanager.git package/luci-app-filemanager
 
 # openlist
 # rm -rf feeds/packages/net/openlist
@@ -203,6 +189,9 @@ git clone --depth=1 https://github.com/tty228/luci-app-wechatpush.git package/lu
 
 # easytier
 git clone --depth=1 https://github.com/EasyTier/luci-app-easytier.git package/luci-app-easytier
+
+# quickfile
+git clone --depth=1 https://github.com/sbwml/luci-app-quickfile.git package/luci-app-quickfile
 
 # webdav ( openwrt ≥ 24.10 ) 
 # git clone --depth=1 https://github.com/sbwml/luci-app-webdav.git package/luci-app-webdav
