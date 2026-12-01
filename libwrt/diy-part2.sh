@@ -190,9 +190,6 @@ git clone --depth=1 https://github.com/tty228/luci-app-wechatpush.git package/lu
 # easytier
 git clone --depth=1 https://github.com/EasyTier/luci-app-easytier.git package/luci-app-easytier
 
-# quickfile
-git clone --depth=1 https://github.com/sbwml/luci-app-quickfile.git package/luci-app-quickfile
-
 # webdav ( openwrt ≥ 24.10 ) 
 # git clone --depth=1 https://github.com/sbwml/luci-app-webdav.git package/luci-app-webdav
 
