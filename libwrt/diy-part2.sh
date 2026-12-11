@@ -110,14 +110,14 @@ git clone --depth=1 -b dev https://github.com/vernesong/OpenClash.git package/lu
 # nikki ( Mihomo Kernel )
 git clone --depth=1 -b main https://github.com/nikkinikki-org/OpenWrt-nikki.git package/luci-app-nikki
 
-# ssclash ( Mihomo Kernel )
-# git clone --depth=1 -b main https://github.com/zerolabnet/SSClash.git package/luci-app-ssclash
-
 # clashoo ( Mihomo Kernel )
-# git clone --depth=1 https://github.com/kenzok8/openwrt-clashoo.git package/luci-app-clashoo
+git clone --depth=1 https://github.com/kenzok8/openwrt-clashoo.git package/luci-app-clashoo
 
 # fchomo ( Mihomo Kernel  ) OpenWrt ≥ 24.10
 # git clone --depth=1 -b master https://github.com/fcshark-org/openwrt-fchomo.git package/luci-app-fchomo
+
+# ssclash ( Mihomo Kernel )
+# git clone --depth=1 -b main https://github.com/zerolabnet/SSClash.git package/luci-app-ssclash
 
 # homeproxy ( SingBox Kernel )
 # rm -rf feeds/luci/applications/luci-app-homeproxy
