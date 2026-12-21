@@ -193,7 +193,7 @@ git clone --depth=1 https://github.com/EasyTier/luci-app-easytier.git package/lu
 # tailscale
 # rm -rf feeds/luci/applications/luci-app-tailscale-community
 # rm -rf feeds/packages/net/tailscale
-# git clone --depth=1 https://github.com/whzhni1/luci-app-tailscale package/luci-app-tailscale
+git clone --depth=1 https://github.com/whzhni1/luci-app-tailscale.git package/luci-app-tailscale
 # git clone --depth=1 https://github.com/tokisaki-galaxy/luci-app-tailscale-community.git package/luci-app-tailscale-community
 
 # webdav ( openwrt ≥ 24.10 ) 
