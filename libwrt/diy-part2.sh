@@ -120,7 +120,8 @@ git clone --depth=1 https://github.com/kenzok8/openwrt-clashoo.git package/luci-
 # git clone --depth=1 -b main https://github.com/zerolabnet/SSClash.git package/luci-app-ssclash
 
 # homeproxy ( SingBox Kernel )
-# rm -rf feeds/luci/applications/luci-app-homeproxy
+rm -rf feeds/luci/applications/luci-app-homeproxy
+git clone --depth=1 https://github.com/weicaixian86/luci-app-homeproxy.git package/luci-app-homeproxy
 # git clone --depth=1 https://github.com/XiaoHaiSly/luci-app-homeproxy.git package/luci-app-homeproxy
 # git clone --depth=1 -b dev https://github.com/immortalwrt/homeproxy.git package/luci-app-homeproxy
 
